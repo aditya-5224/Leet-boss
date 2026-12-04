@@ -191,6 +191,7 @@ Here's the complete, copy-paste-friendly README.md code for your LeetCode soluti
 | [3498-reverse-degree-of-a-string](https://github.com/aditya-5224/Leet-boss/tree/master/3498-reverse-degree-of-a-string) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/aditya-5224/Leet-boss/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/aditya-5224/Leet-boss/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/aditya-5224/Leet-boss/tree/master/3884-first-matching-character-from-both-ends) |
 ## Backtracking
 |  |
 | ------- |
@@ -492,6 +493,7 @@ Here's the complete, copy-paste-friendly README.md code for your LeetCode soluti
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/aditya-5224/Leet-boss/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aditya-5224/Leet-boss/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/aditya-5224/Leet-boss/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/aditya-5224/Leet-boss/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
