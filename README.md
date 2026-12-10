@@ -141,6 +141,7 @@ Here's the complete, copy-paste-friendly README.md code for your LeetCode soluti
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/aditya-5224/Leet-boss/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aditya-5224/Leet-boss/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/aditya-5224/Leet-boss/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2295-replace-elements-in-an-array](https://github.com/aditya-5224/Leet-boss/tree/master/2295-replace-elements-in-an-array) |
 | [2848-points-that-intersect-with-cars](https://github.com/aditya-5224/Leet-boss/tree/master/2848-points-that-intersect-with-cars) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/aditya-5224/Leet-boss/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/aditya-5224/Leet-boss/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -315,6 +316,7 @@ Here's the complete, copy-paste-friendly README.md code for your LeetCode soluti
 | [2164-sort-even-and-odd-indices-independently](https://github.com/aditya-5224/Leet-boss/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/aditya-5224/Leet-boss/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2293-min-max-game](https://github.com/aditya-5224/Leet-boss/tree/master/2293-min-max-game) |
+| [2295-replace-elements-in-an-array](https://github.com/aditya-5224/Leet-boss/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aditya-5224/Leet-boss/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2602-minimum-operations-to-make-all-array-elements-equal](https://github.com/aditya-5224/Leet-boss/tree/master/2602-minimum-operations-to-make-all-array-elements-equal) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/aditya-5224/Leet-boss/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -505,6 +507,7 @@ Here's the complete, copy-paste-friendly README.md code for your LeetCode soluti
 | [2221-find-triangular-sum-of-an-array](https://github.com/aditya-5224/Leet-boss/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aditya-5224/Leet-boss/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2293-min-max-game](https://github.com/aditya-5224/Leet-boss/tree/master/2293-min-max-game) |
+| [2295-replace-elements-in-an-array](https://github.com/aditya-5224/Leet-boss/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/aditya-5224/Leet-boss/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/aditya-5224/Leet-boss/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/aditya-5224/Leet-boss/tree/master/3498-reverse-degree-of-a-string) |
